@@ -259,7 +259,8 @@ h1 {
 
 .subtitle a,
 .bio a,
-.work-item p a {
+.work-item p a,
+.news-list a {
     color: var(--link);
     text-decoration: none;
     border-bottom: 1.5px solid var(--tag-bg);
@@ -268,7 +269,8 @@ h1 {
 
 .subtitle a:hover,
 .bio a:hover,
-.work-item p a:hover {
+.work-item p a:hover,
+.news-list a:hover {
     border-color: var(--accent);
 }
 
@@ -341,6 +343,31 @@ h2 {
 .h2-mark {
     position: relative;
     display: inline-block;
+}
+
+/* ---------- News ---------- */
+.news-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.9rem;
+}
+
+.news-list li {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 1rem;
+    align-items: baseline;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.news-date {
+    font-family: 'Caveat', cursive;
+    font-size: 1.2rem;
+    color: var(--accent);
 }
 
 /* ---------- Work ---------- */
